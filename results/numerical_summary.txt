@@ -1,0 +1,7 @@
+      Age             FCVC            NCP             CH2O            FAF              TUE        
+ Min.   :14.00   Min.   :1.000   Min.   :1.000   Min.   :1.000   Min.   :0.0000   Min.   :0.0000  
+ 1st Qu.:19.95   1st Qu.:2.000   1st Qu.:2.659   1st Qu.:1.585   1st Qu.:0.1245   1st Qu.:0.0000  
+ Median :22.78   Median :2.386   Median :3.000   Median :2.000   Median :1.0000   Median :0.6253  
+ Mean   :24.31   Mean   :2.419   Mean   :2.686   Mean   :2.008   Mean   :1.0103   Mean   :0.6579  
+ 3rd Qu.:26.00   3rd Qu.:3.000   3rd Qu.:3.000   3rd Qu.:2.477   3rd Qu.:1.6667   3rd Qu.:1.0000  
+ Max.   :61.00   Max.   :3.000   Max.   :4.000   Max.   :3.000   Max.   :3.0000   Max.   :2.0000  

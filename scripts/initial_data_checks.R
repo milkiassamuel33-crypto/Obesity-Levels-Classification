@@ -1,23 +1,13 @@
-
-################################################
 # MAST6100 - OBESITY CLASSIFICATION
 # Initial dataset import and data quality checks
-################################################
 
 # 1. Load packages
-
 install.packages("tidyverse")
 
 library(tidyverse)
 
-# 2. Import dataset
-
-data <- read.csv(
-  "data/ObesityDataSet_raw_and_data_sinthetic.csv",
-  sep = ",",
-  stringsAsFactors = FALSE,
-  check.names = FALSE
-)
+# 2. read dataset
+data <- read.csv("data/ObesityDataSet_raw_and_data_sinthetic.csv")
 
 # 3. Display first six observations
 head(data)
@@ -47,7 +37,7 @@ table(data$NObeyesdad)
 prop.table(table(data$NObeyesdad))
 
 # 12. Check numerical variables
-summary(data %>% select(where(is.numeric)))
+summary(select(data, where(is.numeric)))
 
 # 13. Check categorical variables
 data %>%
@@ -68,8 +58,7 @@ capture.output(
   file = "initial_data_checks.txt"
 )
 
-
-# Create a modelling dataset where height and weight aren't included
+# Remove the height and weight from the modelling data
 model_data <- data %>%
   select(-Height, -Weight)
 
